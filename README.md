@@ -1,4 +1,22 @@
-## Hi there 👋
+# Hi, I'm Eddy 👋
+
+🎓 Applied Computer Science Student  
+💻 Java & Web Developer  
+📍 Nairobi, Kenya  
+
+## Skills
+- Java, C/C++
+- HTML, CSS, JavaScript
+- MySQL
+- Git & GitHub
+
+## Projects
+- Java Login System with MySQL
+- Student Management System
+- Personal Portfolio Website
+
+## Contact Me
+Email: eddyguya128@gmail.com## Hi there 👋
 
 <!--
 **nobledollae/nobledollae** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
