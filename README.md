@@ -1,11 +1,12 @@
-# Hi, I'm Eddy 👋
+# Hi, I'm Eddy Mboya 👋
 
-🎓 Applied Computer Science Student  
-💻 Java & Web Developer  
+🎓 Applied Computer Science Graduate 
+💻 Full Stack Developer  
 📍 Nairobi, Kenya  
 
 ## Skills
 - Java, C/C++
+- Laravel, Php
 - HTML, CSS, JavaScript
 - MySQL
 - Git & GitHub
@@ -13,7 +14,8 @@
 ## Projects
 - Java Login System with MySQL
 - Student Management System
-- Personal Portfolio Website
+- Ticketing System
+- Payment Management System
 
 ## Contact Me
 Email: eddyguya128@gmail.com## Hi there 👋
